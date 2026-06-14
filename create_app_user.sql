@@ -1,0 +1,1 @@
+CREATE USER C##BookSystemUser IDENTIFIED BY StrongPassword123;
